@@ -75,6 +75,7 @@ defmodule ExOKF.MixProject do
   defp package do
     [
       licenses: ["Apache-2.0"],
+      maintainers: ["Thanos Vassilakis"],
       links: %{
         "GitHub" => @source_url,
         "OKF Spec" =>
