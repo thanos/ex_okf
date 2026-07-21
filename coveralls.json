@@ -1,0 +1,15 @@
+{
+  "coverage_options": {
+    "treat_no_relevant_lines_as_covered": true,
+    "output_dir": "cover/",
+    "template_path": "",
+    "minimum_coverage": 95,
+    "html_filter_full_covered": false
+  },
+  "skip_files": [
+    "test/support",
+    "deps"
+  ],
+  "custom_stop_words": [],
+  "custom_start_words": []
+}
