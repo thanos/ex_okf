@@ -4,7 +4,7 @@
 
 ExOKF provides standards-compliant parsing, validation with rich diagnostics, lossless reading and writing, link resolution, graph indexing, high-performance querying, and provenance-aware AI context assembly.
 
-> Correctness before optimization. Strict OKF conformance. Preserve unknown metadata. Rich diagnostics instead of failing fast.
+> Don't use this release (0.1.0) = I'm released it to hex.pm  to test it in a 3rd-party project
 
 ## Installation
 
